@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Reasons You're Amazing 💌</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<canvas id="petalCanvas"></canvas>
+
+<!-- ===== NAV ===== -->
+<nav>
+  <a href="#compliment">Reasons</a>
+  <a href="#admire">Admire</a>
+  <a href="#memories">Memories</a>
+  <a href="#surprises">Surprises</a>
+  <a href="#letter">Letter</a>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-eyebrow"><span>♡</span> made just for you <span>♡</span></div>
+  <h1>A hundred reasons<br/>why you are <em>absolutely amazing</em></h1>
+  <p class="hero-sub">Every single thing listed here? Completely true. No exaggeration. Just the honest truth about how wonderful you are.</p>
+  <a href="#compliment" class="hero-scroll">
+    <span>Scroll to begin</span>
+    <div class="scroll-line"></div>
+  </a>
+</section>
+
+<!-- ===== COMPLIMENT ENGINE ===== -->
+<section class="section reveal" id="compliment">
+  <span class="section-label">✦ Reason generator</span>
+  <h2 class="section-title">Why you're amazing</h2>
+  <p class="section-sub">Every click reveals a new reason. There are 18 of them — can you find them all?</p>
+
+  <div class="comp-wrap">
+    <div class="comp-card">
+      <div class="comp-tag" id="compTag">Reason #1 of 18</div>
+      <div class="comp-text" id="compText">The way your eyes light up when you talk about something you love — it's honestly one of the most beautiful things I've ever seen.</div>
+      <div class="comp-emoji" id="compEmoji">🌸</div>
+      <div class="comp-footer">
+        <span class="comp-counter" id="compCounter">1 discovered</span>
+        <div class="comp-progress"><div class="comp-bar" id="compBar" style="width:5.5%"></div></div>
+      </div>
+    </div>
+    <button class="btn-comp" onclick="nextComp()">✨ &nbsp;Give me another reason</button>
+  </div>
+</section>
+
+<!-- ===== ADMIRE GRID ===== -->
+<section class="section reveal" id="admire">
+  <span class="section-label">✦ Things I genuinely admire</span>
+  <h2 class="section-title">What makes you, <em>you</em></h2>
+  <p class="section-sub">These aren't compliments. They're observations.</p>
+
+  <div class="reasons-grid">
+    <div class="reason-card">
+      <div class="reason-num">01</div>
+      <div class="reason-emoji">💬</div>
+      <div class="reason-title">The way you listen</div>
+      <div class="reason-body">You don't just wait to talk. You actually hear people. That's rarer than you think.</div>
+    </div>
+    <div class="reason-card">
+      <div class="reason-num">02</div>
+      <div class="reason-emoji">🔥</div>
+      <div class="reason-title">Your stubbornness</div>
+      <div class="reason-body">You stand by what you believe in. Most people fold. You don't.</div>
+    </div>
+    <div class="reason-card">
+      <div class="reason-num">03</div>
+      <div class="reason-emoji">😂</div>
+      <div class="reason-title">That laugh</div>
+      <div class="reason-body">When you actually laugh — like lose yourself laughing — it's genuinely contagious.</div>
+    </div>
+    <div class="reason-card">
+      <div class="reason-num">04</div>
+      <div class="reason-emoji">🌊</div>
+      <div class="reason-title">How you handle hard things</div>
+      <div class="reason-body">Quietly. Without making it anyone else's problem. That takes serious strength.</div>
+    </div>
+    <div class="reason-card">
+      <div class="reason-num">05</div>
+      <div class="reason-emoji">🌟</div>
+      <div class="reason-title">Your energy</div>
+      <div class="reason-body">A room feels different when you're in it. Lighter. More alive. People feel that.</div>
+    </div>
+    <div class="reason-card">
+      <div class="reason-num">06</div>
+      <div class="reason-emoji">🎯</div>
+      <div class="reason-title">How passionate you get</div>
+      <div class="reason-body">About the things you love? You're electric. It makes other people care too.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MEMORY TIMELINE ===== -->
+<section class="section reveal" id="memories">
+  <span class="section-label">✦ Our little chapters</span>
+  <h2 class="section-title">Memories worth keeping</h2>
+  <p class="section-sub">Tap any memory to unlock a hidden thought inside it. 💭</p>
+
+  <div class="timeline">
+
+    <div class="memory-item" onclick="toggleMem(this)">
+      <div class="memory-dot"></div>
+      <div class="memory-box">
+        <div class="memory-date">📅 The very beginning</div>
+        <div class="memory-title">The first time we actually talked</div>
+        <div class="memory-desc">I had no idea that conversation would stick the way it did. But something about the way you spoke made me want to keep listening.</div>
+        <div class="memory-hidden">
+          <div class="memory-secret-text">"I went home and thought — okay, this person is different. I was completely right."</div>
+        </div>
+        <div class="memory-hint">🔓 Tap to unlock a hidden thought</div>
+      </div>
+    </div>
+
+    <div class="memory-item" onclick="toggleMem(this)">
+      <div class="memory-dot"></div>
+      <div class="memory-box">
+        <div class="memory-date">📅 That one afternoon</div>
+        <div class="memory-title">The laugh that started everything</div>
+        <div class="memory-desc">You laughed at something absolutely ridiculous. So hard you couldn't breathe. And somehow that one laugh made everything click.</div>
+        <div class="memory-hidden">
+          <div class="memory-secret-text">"I catch myself smiling alone just remembering it. That kind of laugh is a gift."</div>
+        </div>
+        <div class="memory-hint">🔓 Tap to unlock a hidden thought</div>
+      </div>
+    </div>
+
+    <div class="memory-item" onclick="toggleMem(this)">
+      <div class="memory-dot"></div>
+      <div class="memory-box">
+        <div class="memory-date">📅 That dumb argument</div>
+        <div class="memory-title">The food debate</div>
+        <div class="memory-desc">We disagreed completely over something so silly. You made your case so passionately, I almost actually switched sides.</div>
+        <div class="memory-hidden">
+          <div class="memory-secret-text">"Your conviction — even about small things — is one of my favourite things about you."</div>
+        </div>
+        <div class="memory-hint">🔓 Tap to unlock a hidden thought</div>
+      </div>
+    </div>
+
+    <div class="memory-item" onclick="toggleMem(this)">
+      <div class="memory-dot"></div>
+      <div class="memory-box">
+        <div class="memory-date">📅 Late at night</div>
+        <div class="memory-title">That 2am conversation</div>
+        <div class="memory-desc">Neither of us wanted to stop talking. Topics went everywhere. It felt completely effortless. Like time stopped cooperating on purpose.</div>
+        <div class="memory-hidden">
+          <div class="memory-secret-text">"Those are the nights I hold onto. When the world gets quiet and conversation gets honest."</div>
+        </div>
+        <div class="memory-hint">🔓 Tap to unlock a hidden thought</div>
+      </div>
+    </div>
+
+    <div class="memory-item" onclick="toggleMem(this)">
+      <div class="memory-dot"></div>
+      <div class="memory-box">
+        <div class="memory-date">📅 A quiet moment</div>
+        <div class="memory-title">When you didn't even know</div>
+        <div class="memory-desc">You said something small. Casually. Not even thinking about it. But it stayed with me for days after.</div>
+        <div class="memory-hidden">
+          <div class="memory-secret-text">"You have a way of saying exactly the right thing without knowing you said it. That's rare."</div>
+        </div>
+        <div class="memory-hint">🔓 Tap to unlock a hidden thought</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== SURPRISES ===== -->
+<section class="section reveal" id="surprises">
+  <span class="section-label">✦ Sealed just for you</span>
+  <h2 class="section-title">Hidden messages 💌</h2>
+  <p class="section-sub">Each envelope holds something I wanted to say but never found the right moment for.</p>
+
+  <div class="envelopes">
+    <div class="envelope" onclick="openEnv(this)">
+      <span class="env-icon">💌</span>
+      <span class="env-label">Secret #1 — tap to open</span>
+      <span class="env-message">You make ordinary moments feel like they matter. That's not a small thing. That's actually everything.</span>
+    </div>
+    <div class="envelope" onclick="openEnv(this)">
+      <span class="env-icon">🌹</span>
+      <span class="env-label">Secret #2 — tap to open</span>
+      <span class="env-message">I've never had to try to be myself around you. That kind of comfort doesn't come easy. Don't underestimate it.</span>
+    </div>
+    <div class="envelope" onclick="openEnv(this)">
+      <span class="env-icon">⭐</span>
+      <span class="env-label">Secret #3 — tap to open</span>
+      <span class="env-message">You're the kind of person people remember for decades. Years from now, someone will say — she changed things. And they'll be right.</span>
+    </div>
+    <div class="envelope" onclick="openEnv(this)">
+      <span class="env-icon">🫧</span>
+      <span class="env-label">Secret #4 — tap to open</span>
+      <span class="env-message">On your worst days, you're still someone worth rooting for. Please never stop believing that.</span>
+    </div>
+    <div class="envelope" onclick="openEnv(this)">
+      <span class="env-icon">🎁</span>
+      <span class="env-label">Secret #5 — tap to open</span>
+      <span class="env-message">Knowing you is one of the genuinely good things that's happened to me. I mean that with my whole chest.</span>
+    </div>
+    <div class="envelope" onclick="openEnv(this)">
+      <span class="env-icon">🌙</span>
+      <span class="env-label">Secret #6 — tap to open</span>
+      <span class="env-message">The world is better because you're in it. That sounds like a line. It isn't. It's just the truth.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LETTER ===== -->
+<section class="section reveal" id="letter">
+  <div class="letter">
+    <span class="letter-opener">✦ &nbsp; a note from me &nbsp; ✦</span>
+    <span class="letter-hearts">♡ ♡ ♡</span>
+    <h2>You don't need a reason<br/>to be reminded.</h2>
+    <p>This page exists because the people we care about most don't always hear it enough. So it's written down. All of it. So you can come back whenever you need to.</p>
+    <p>You're doing better than you think you are. You're more loved than you've let yourself believe. And honestly? You're a lot to handle — in the most wonderful way possible.</p>
+    <p>Keep going. Keep being exactly this.</p>
+    <div class="letter-sig">— made with a lot of love, just for you 🌸</div>
+  </div>
+</section>
+
+<div style="height:80px"></div>
+
+<!-- Music & Toast -->
+<button class="music-toggle" id="musicBtn" onclick="toggleMusic()" title="Toggle ambient music">🎵</button>
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
